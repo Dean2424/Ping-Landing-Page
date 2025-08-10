@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Ping coming soon page</title>
+
+</head>
+<body>
+  <header>
+    <img class="ping-logo" src="./images/logo.svg" alt="Ping Logo">
+    <h1>We are launching <span class="dark-text">soon!</span></h1>
+    <p class="subscribe-text">Subscribe and get notified</p>
+  </header>
+ <main>
+  <section class="email-input">
+    <div class="error-container">
+      <label for="email"></label>
+      <input type="text" name="email" id="email-address" placeholder="Your email address..." required>
+      <p class="error-msg" id="error-text">Please provide a valid email address</p>
+      </div>
+      <button id="submit-btn" type="submit">
+        Notify Me
+      </button>
+    </section>
+    <section class="hero-section">
+      <img class="hero-dashboard" src="./images/illustration-dashboard.png" alt="Dashboard">
+    </section>
+ </main> 
+  <footer>
+    <div class="socials-container">
+      <img class="icon" src="./images/facebook.png" alt="Facebook Icon">
+      <img class="icon" src="./images/social.png" alt="Twitter Icon">
+      <img class="icon" src="./images/instagram.png" alt="Instagram Icon">
+    </div>
+    <div class="copyright-container">
+      <p>&copy; Copyright Ping. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
